@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field notes | Agent Build</title>
+<link rel="stylesheet" href="agent-build.css">
+<script defer src="agent-build.js"></script>
+<style>
+  html { scrollbar-gutter: stable both-edges }
+  body { margin: auto; max-width: 64rem; padding: 2rem 5vw; background: #f6f4ea; color: #203831; font: 18px/1.55 system-ui }
+  header, footer { display:flex; justify-content: space-between; align-items:center; flex-wrap:wrap; gap:1rem }
+  button { font:inherit; background:none; color:inherit; border:1px solid; padding:.5rem 1rem; cursor:pointer }
+  section { min-height:65vh; padding:10vh 0 }
+  h1,h2 { font: normal clamp(3rem,10vw,7.5rem)/1 Georgia,serif; letter-spacing:-.04em; margin:.35em 0 }
+  p { max-width:36ch }
+  hr { border:0; border-top:1px solid }
+</style>
+<body data-build-mode="home">
+<header><strong data-build="Name the journal|নাম লিখি">Field notes / 01</strong>
+<button data-build="Set mode|ধরন বাছি" data-build-color="#813f28" onclick="document.body.dataset.buildMode=document.body.dataset.buildMode==='home'?'work':'home';this.textContent=document.body.dataset.buildMode==='home'?'Try work mode':'Try home mode'">Try work mode</button></header>
+<main>
+<section><small data-build="Mark time|সময় লিখি">06:10 / ESTUARY</small>
+<h1 data-build="Set title|শিরোনাম লিখি" data-build-color="#185842">Low water</h1>
+<p data-build="Note tracks|ছাপ দেখি" data-build-color="#814036">A row of small prints leads from the reeds to the water. The last two have filled with sand.</p></section>
+<hr data-build="Rule page|দাগ টানি">
+<section><small data-build="Log tide|জোয়ার লিখি">12:32 / CHANNEL</small>
+<h2 data-build="Set heading|শিরোনাম লিখি" data-build-color="#185842">The turn</h2>
+<p data-build="Trace current|স্রোত দেখি">A leaf floats upstream. The posts of the old jetty disappear one by one.</p></section>
+<hr data-build="Close page|পাতা শেষ করি">
+<footer><span data-build="Sign page|সই করি">End of entry</span><a data-build="Return|ফিরে যাই" href="#">Back to top</a></footer>
+</body></html>

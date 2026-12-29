@@ -1,0 +1,21 @@
+.ab-layer {
+  --ab-ready: yes;
+  position: fixed; inset: 0; z-index: 2147483646;
+  pointer-events: none; overflow: hidden;
+}
+.ab-job {
+  position: absolute; left: 0; top: 0; display: flex; align-items: center;
+  width: max-content; gap: 2px; visibility: hidden;
+  font: 650 13px/1.35 system-ui, sans-serif;
+}
+.ab-job span {
+  background: var(--ab-color); color: white; padding: 3px 7px; border-radius: 4px;
+}
+.ab-job svg { width: 20px; height: 20px; fill: var(--ab-color); stroke: white }
+[data-build-mode="home"] [data-build]:not(:focus-within) {
+  mask-image: var(--ab-mask, none);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ab-layer { display: none }
+  [data-build-mode="home"] [data-build] { mask-image: none }
+}
